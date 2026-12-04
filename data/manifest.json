@@ -1,12 +1,12 @@
 {
-"updated_at":"2026-12-03T05:07:16.834742+00:00",
+"updated_at":"2026-12-04T05:59:57.454348+00:00",
 "kev":{
 "status":"ok",
-"count":1810
+"count":1811
 },
 "nvd":{
 "status":"ok",
-"count":7344,
+"count":8467,
 "window_days":7
 }
 }
